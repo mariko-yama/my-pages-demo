@@ -1,11 +1,11 @@
-﻿<!doctype html>
+<!doctype html>
 <!--
   ============================================================
-  pages-demo 隕区悽繝・Φ繝励Ξ繝ｼ繝茨ｼ井ｸ榊虚逕｣LP鬚ｨ / daimaru-fudosan.com 繧剃ｸ区聞縺搾ｼ・
-  蜀咏悄縺ｯ蜷梧｢ｱ縺ｮ gen_images.py・・ano Banana / Gemini 3 Pro Image・峨〒
-  images/ 縺ｫ逕滓・縺励※菴ｿ縺・ら判蜒上′辟｡縺上※繧ゅげ繝ｩ繝・・繧ｷ繝ｧ繝ｳ縺ｧ蟠ｩ繧後↑縺・・
-  謾ｹ螟峨＠繧・☆縺・ｈ縺・∝､峨∴繧句ｴ謇繧偵絶蔵縲懌側縲代・繧ｳ繝｡繝ｳ繝医〒遉ｺ縺励※縺・ｋ縲・
-  逕滓・譎ゅ・ 山口まりこ 家族の毎日を、いちばん近くで支える家を。 岐阜エリアで、より良い住まいをより安く、誠実にお届けします。 繧呈悽莠ｺ縺ｮ蜀・ｮｹ縺ｫ鄂ｮ謠帙☆繧九・
+  pages-demo 見本テンプレート（不動産LP風 / daimaru-fudosan.com を下敷き）
+  写真は同梱の gen_images.py（Nano Banana / Gemini 3 Pro Image）で
+  images/ に生成して使う。画像が無くてもグラデーションで崩れない。
+  改変しやすいよう、変える場所を【①〜⑤】のコメントで示している。
+  生成時は 山口まりこ 家族の毎日を、いちばん近くで支える家を。 岐阜エリアで、より良い住まいをより安く、誠実にお届けします。 を本人の内容に置換する。
   ============================================================
 -->
 <html lang="ja">
@@ -14,24 +14,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>山口まりこ</title>
   <meta name="description" content="岐阜エリアで、より良い住まいをより安く、誠実にお届けします。" />
-  <!-- 繝輔ぃ繝薙さ繝ｳ・医ち繝悶・繧｢繧､繧ｳ繝ｳ・峨ょ､夜Κ繝輔ぃ繧､繝ｫ荳崎ｦ√・SVG繝・・繧ｿURI -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>匠</text></svg>" />
+  <!-- ファビコン（タブのアイコン）。外部ファイル不要のSVGデータURI -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🏠</text></svg>" />
   <meta property="og:title" content="山口まりこ" />
   <meta property="og:description" content="岐阜エリアで、より良い住まいをより安く、誠実にお届けします。" />
   <meta property="og:type" content="website" />
   <style>
-    /* 縲絶贈濶ｲ繧貞､峨∴繧九代％縺薙・3濶ｲ繧貞､峨∴繧九□縺代〒繧ｵ繧､繝亥・菴薙・蜊ｰ雎｡縺悟､峨ｏ繧・*/
+    /* 【②色を変える】ここの3色を変えるだけでサイト全体の印象が変わる */
     :root{
-      --accent:#e8380d;   /* 繝｡繧､繝ｳ繧ｫ繝ｩ繝ｼ・亥､ｧ荳ｸ・晄愕襍､・・*/
-      --ink:#121212;      /* 譁・ｭ苓牡 */
-      --bg:#f6f7f9;       /* 閭梧勹濶ｲ */
+      --accent:#e8380d;   /* メインカラー（大丸＝朱赤） */
+      --ink:#121212;      /* 文字色 */
+      --bg:#f6f7f9;       /* 背景色 */
       --card:#ffffff;
       --muted:#6b7280;
     }
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
     body{
-      font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","貂ｸ繧ｴ繧ｷ繝・け","Yu Gothic",YuGothic,"繝偵Λ繧ｮ繝手ｧ偵ざ Pro","Hiragino Kaku Gothic Pro",Meiryo,sans-serif;
+      font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","游ゴシック","Yu Gothic",YuGothic,"ヒラギノ角ゴ Pro","Hiragino Kaku Gothic Pro",Meiryo,sans-serif;
       color:var(--ink);background:var(--bg);line-height:1.8;-webkit-font-smoothing:antialiased;
     }
     .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
@@ -45,7 +45,7 @@
     .nav nav a:hover{color:var(--accent)}
     @media(max-width:640px){.nav nav{display:none}}
 
-    /* 繝偵・繝ｭ繝ｼ・壼・逵・images/hero.jpg 縺ｮ荳翫↓證励＞蟶ｯ繧帝㍾縺ｭ縺ｦ譁・ｭ励ｒ隱ｭ縺ｿ繧・☆縺・*/
+    /* ヒーロー：写真 images/hero.jpg の上に暗い帯を重ねて文字を読みやすく */
     .hero{position:relative;color:#fff;text-align:center;padding:130px 20px 150px;
       background:linear-gradient(rgba(18,12,8,.55),rgba(58,17,9,.68)),
                  #2a2018 url('images/hero.jpg') center/cover no-repeat}
@@ -73,7 +73,7 @@
     .card{background:var(--card);border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.07);
       transition:transform .18s,box-shadow .18s}
     .card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(0,0,0,.13)}
-    /* 蜀咏悄縺檎┌縺上※繧ょｴｩ繧後↑縺・ｈ縺・げ繝ｩ繝・・繧ｷ繝ｧ繝ｳ閭梧勹繧呈聞縺阪√◎縺ｮ荳翫↓逕ｻ蜒上ｒ霈峨○繧・*/
+    /* 写真が無くても崩れないようグラデーション背景を敷き、その上に画像を載せる */
     .card img.ph{width:100%;height:190px;object-fit:cover;display:block;
       background:linear-gradient(135deg,#e9edf2,#cdd5de)}
     .card .body{padding:18px 20px}
@@ -90,79 +90,78 @@
 </head>
 <body>
 
-  <!-- 縲絶蔵縺ｾ縺壻ｼ夂､ｾ蜷阪ｒ螟峨∴繧九・-->
+  <!-- 【①まず会社名を変える】 -->
   <header class="nav">
     <div class="wrap">
       <div class="brand"><b>山口まりこ</b></div>
       <nav>
-        <a href="#works">蛻・ｭｲ繝ｻ迚ｩ莉ｶ</a>
-        <a href="#event">繧､繝吶Φ繝・/a>
-        <a href="#column">繧ｳ繝ｩ繝</a>
-        <a href="#contact">縺雁撫縺・粋繧上○</a>
+        <a href="#works">分譲・物件</a>
+        <a href="#event">イベント</a>
+        <a href="#column">コラム</a>
+        <a href="#contact">お問い合わせ</a>
       </nav>
     </div>
   </header>
 
-  <!-- 縲絶蔵繧ｭ繝｣繝・メ繧ｳ繝斐・繧貞､峨∴繧九題レ譎ｯ蜀咏悄縺ｯ images/hero.jpg -->
+  <!-- 【①キャッチコピーを変える】背景写真は images/hero.jpg -->
   <section class="hero">
-    <div class="badge">逹蟾･莉ｶ謨ｰ 9蟷ｴ騾｣邯・No.1</div>
+    <div class="badge">着工件数 9年連続 No.1</div>
     <h1>家族の毎日を、いちばん近くで支える家を。</h1>
     <p>岐阜エリアで、より良い住まいをより安く、誠実にお届けします。</p>
-    <a class="btn" href="#contact">辟｡譁吶〒逶ｸ隲・☆繧・/a>
+    <a class="btn" href="#contact">無料で相談する</a>
   </section>
 
   <div class="wrap">
     <div class="stats">
-      <div class="stat"><div class="num">9<span style="font-size:1rem">蟷ｴ騾｣邯・/span></div><div class="lbl">逹蟾･莉ｶ謨ｰ繧ｨ繝ｪ繧｢No.1</div></div>
-      <div class="stat"><div class="num">2,000<span style="font-size:1rem">譽・</span></div><div class="lbl">縺薙ｌ縺ｾ縺ｧ縺ｮ譁ｽ蟾･螳溽ｸｾ</div></div>
-      <div class="stat"><div class="num">99<span style="font-size:1rem">%</span></div><div class="lbl">縺雁ｮ｢讒俶ｺ雜ｳ蠎ｦ</div></div>
+      <div class="stat"><div class="num">9<span style="font-size:1rem">年連続</span></div><div class="lbl">着工件数エリアNo.1</div></div>
+      <div class="stat"><div class="num">2,000<span style="font-size:1rem">棟+</span></div><div class="lbl">これまでの施工実績</div></div>
+      <div class="stat"><div class="num">99<span style="font-size:1rem">%</span></div><div class="lbl">お客様満足度</div></div>
     </div>
   </div>
 
-  <!-- 迚ｩ莉ｶ・壼・逵溘・ images/house1縲・.jpg・医絶造縲代き繝ｼ繝峨・繧ｳ繝斐・縺ｧ蠅玲ｸ帙〒縺阪ｋ・・-->
+  <!-- 物件：写真は images/house1〜3.jpg（【③】カードはコピペで増減できる） -->
   <section class="block" id="works">
     <div class="wrap">
-      <div class="sec-ttl"><span>OUR HOUSES</span><h2>蛻・ｭｲ繝ｻ譁ｰ逹迚ｩ莉ｶ</h2></div>
+      <div class="sec-ttl"><span>OUR HOUSES</span><h2>分譲・新着物件</h2></div>
       <div class="cards">
-        <div class="card"><img class="ph" src="images/house1.jpg" alt="迚ｩ莉ｶ1"><div class="body"><span class="tag">譁ｰ逹</span><h3>繝繧､繝槭Ν繧ｿ繧ｦ繝ｳ 隨譛ｨ5 A譽・/h3><div class="meta">蟯宣・蟶・・・3,480荳・・ ・・4LDK</div></div></div>
-        <div class="card"><img class="ph" src="images/house2.jpg" alt="迚ｩ莉ｶ2"><div class="body"><span class="tag">莠ｺ豌・/span><h3>繝繧､繝槭Ν繧ｿ繧ｦ繝ｳ 蝨溽伐4 B譽・/h3><div class="meta">蜿ｯ蜈仙ｸ・・・3,180荳・・ ・・4LDK</div></div></div>
-        <div class="card"><img class="ph" src="images/house3.jpg" alt="迚ｩ莉ｶ3"><div class="body"><span class="tag">谿九ｊ1譽・/span><h3>繝繧､繝槭Ν繧ｿ繧ｦ繝ｳ 荳ｭ鮓・0 A譽・/h3><div class="meta">蟯宣・蟶・・・3,680荳・・ ・・4LDK</div></div></div>
+        <div class="card"><img class="ph" src="images/house1.jpg" alt="物件1"><div class="body"><span class="tag">新着</span><h3>ダイマルタウン 笠木5 A棟</h3><div class="meta">岐阜市 ／ 3,480万円 ／ 4LDK</div></div></div>
+        <div class="card"><img class="ph" src="images/house2.jpg" alt="物件2"><div class="body"><span class="tag">人気</span><h3>ダイマルタウン 土田4 B棟</h3><div class="meta">可児市 ／ 3,180万円 ／ 4LDK</div></div></div>
+        <div class="card"><img class="ph" src="images/house3.jpg" alt="物件3"><div class="body"><span class="tag">残り1棟</span><h3>ダイマルタウン 中鶉10 A棟</h3><div class="meta">岐阜市 ／ 3,680万円 ／ 4LDK</div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- 繧､繝吶Φ繝・-->
+  <!-- イベント -->
   <section class="block" id="event" style="background:#fff">
     <div class="wrap">
-      <div class="sec-ttl"><span>EVENT</span><h2>螳梧・隕句ｭｦ莨壹・繧､繝吶Φ繝域ュ蝣ｱ</h2></div>
+      <div class="sec-ttl"><span>EVENT</span><h2>完成見学会・イベント情報</h2></div>
       <div class="cards">
-        <div class="card"><img class="ph" src="images/event.jpg" alt="隕句ｭｦ莨・><div class="body"><span class="tag">6/6繝ｻ6/7</span><h3>荳螳ｮ蟶り･ｿ莠泌沁4 螳梧・隕句ｭｦ莨・/h3><div class="meta">莠育ｴ・宛 ・・10:00-17:00</div></div></div>
-        <div class="card"><img class="ph" src="images/house2.jpg" alt="隕句ｭｦ莨・><div class="body"><span class="tag">5/30繝ｻ5/31</span><h3>蟯宣・蟶り懸驛ｨ闖ｱ驥・螳梧・隕句ｭｦ莨・/h3><div class="meta">莠育ｴ・宛 ・・10:00-17:00</div></div></div>
-        <div class="card"><img class="ph" src="images/house3.jpg" alt="隕句ｭｦ莨・><div class="body"><span class="tag">5/23繝ｻ5/24</span><h3>蟯宣・蟶ゆｸｭ鮓・螳梧・隕句ｭｦ莨・/h3><div class="meta">莠育ｴ・宛 ・・10:00-17:00</div></div></div>
+        <div class="card"><img class="ph" src="images/event.jpg" alt="見学会"><div class="body"><span class="tag">6/6・6/7</span><h3>一宮市西五城4 完成見学会</h3><div class="meta">予約制 ／ 10:00-17:00</div></div></div>
+        <div class="card"><img class="ph" src="images/house2.jpg" alt="見学会"><div class="body"><span class="tag">5/30・5/31</span><h3>岐阜市茜部菱野 完成見学会</h3><div class="meta">予約制 ／ 10:00-17:00</div></div></div>
+        <div class="card"><img class="ph" src="images/house3.jpg" alt="見学会"><div class="body"><span class="tag">5/23・5/24</span><h3>岐阜市中鶉 完成見学会</h3><div class="meta">予約制 ／ 10:00-17:00</div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- 繧ｳ繝ｩ繝・医絶促繧ｻ繧ｯ繧ｷ繝ｧ繝ｳ繧定ｶｳ縺吶代％縺薙ｒ隍・｣ｽ縺励※縲後♀螳｢讒倥・螢ｰ縲咲ｭ峨ｒ菴懊ｌ繧具ｼ・-->
+  <!-- コラム（【④セクションを足す】ここを複製して「お客様の声」等を作れる） -->
   <section class="block" id="column">
     <div class="wrap">
-      <div class="sec-ttl"><span>COLUMN</span><h2>螳ｶ縺･縺上ｊ繧ｳ繝ｩ繝</h2></div>
+      <div class="sec-ttl"><span>COLUMN</span><h2>家づくりコラム</h2></div>
       <div class="cards">
-        <div class="card"><img class="ph" src="images/column.jpg" alt="繧ｳ繝ｩ繝"><div class="body"><h3>雉・ｲｸ縺ｨ謖√■螳ｶ縺ｩ縺｣縺｡縺後♀蠕暦ｼ・/h3><div class="meta">繝｡繝ｪ繝・ヨ繝ｻ繝・Γ繝ｪ繝・ヨ繧定ｧ｣隱ｬ</div></div></div>
-        <div class="card"><img class="ph" src="images/event.jpg" alt="繧ｳ繝ｩ繝"><div class="body"><h3>謌ｸ蟒ｺ縺ｦ縺ｨ繝槭Φ繧ｷ繝ｧ繝ｳ縺ｮ驕ｸ縺ｳ譁ｹ</h3><div class="meta">蛻､譁ｭ蝓ｺ貅悶ｒ謨ｴ逅・/div></div></div>
-        <div class="card"><img class="ph" src="images/hero.jpg" alt="繧ｳ繝ｩ繝"><div class="body"><h3>2026蟷ｴ 蟯宣・逵・蝨ｰ萓｡繝ｩ繝ｳ繧ｭ繝ｳ繧ｰ</h3><div class="meta">蜈ｬ遉ｺ蝨ｰ萓｡縺ｮ謗ｨ遘ｻ繧らｴｹ莉・/div></div></div>
+        <div class="card"><img class="ph" src="images/column.jpg" alt="コラム"><div class="body"><h3>賃貸と持ち家どっちがお得？</h3><div class="meta">メリット・デメリットを解説</div></div></div>
+        <div class="card"><img class="ph" src="images/event.jpg" alt="コラム"><div class="body"><h3>戸建てとマンションの選び方</h3><div class="meta">判断基準を整理</div></div></div>
+        <div class="card"><img class="ph" src="images/hero.jpg" alt="コラム"><div class="body"><h3>2026年 岐阜県 地価ランキング</h3><div class="meta">公示地価の推移も紹介</div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- 縲絶側騾｣邨｡蜈医ｒ閾ｪ蛻・・繧ゅ・縺ｫ縲・-->
+  <!-- 【⑤連絡先を自分のものに】 -->
   <section class="cta" id="contact">
-    <h2>螳ｶ縺･縺上ｊ縺ｮ縺皮嶌隲・・辟｡譁吶〒縺・/h2>
+    <h2>家づくりのご相談は無料です</h2>
     <p>岐阜エリアで、より良い住まいをより安く、誠実にお届けします。</p>
-    <a class="btn" href="mailto:info@example.com">繝｡繝ｼ繝ｫ縺ｧ逶ｸ隲・☆繧・/a>
+    <a class="btn" href="mailto:info@example.com">メールで相談する</a>
   </section>
 
-  <footer>ﾂｩ 山口まりこ 窶・繝上Φ繧ｺ繧ｪ繝ｳ縺ｧ菴懊▲縺・GitHub Pages 繧ｵ繧､繝・/footer>
+  <footer>© 山口まりこ — ハンズオンで作った GitHub Pages サイト</footer>
 </body>
 </html>
-
